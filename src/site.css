@@ -1,0 +1,10 @@
+/*
+  Additions to Styles/styles.css. That file is the source of truth for the design and is not edited;
+  everything here styles elements or states it doesn't have, using its color variables.
+*/
+
+/*Classes: the picture fades out to show the details card underneath*/
+.blog-hold .blogs .blog.revealed{
+    opacity: 0;
+    pointer-events: none;
+}
