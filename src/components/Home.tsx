@@ -16,7 +16,7 @@ function Home({active, intro, resume}: IHomeProps){
                 <div className="left-header">
                     <div className="h-shape" />
                     <div className="image">
-                        <img src="img/IMG_3499.jpeg" alt="" />
+                        <img src="img/IMG_3499.jpeg" alt="Portrait of Alex Picard" />
                     </div>
                 </div>
                 <div className="right-header">

@@ -73,7 +73,7 @@ function CourseCard({course, revealed, onToggle}: ICourseCardProps){
                 onClick={flip}
                 onKeyDown={handleKey}
             >
-                <img className={course.fit ? "fit" : undefined} src={course.image} alt={course.alt} />
+                <img className={course.fit ? "fit" : undefined} src={course.image} alt={course.alt} loading="lazy" />
                 <div className="blog-text">
                     <h4>{course.code}</h4>
                     <p>{course.name}</p>

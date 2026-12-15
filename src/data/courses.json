@@ -637,59 +637,59 @@
     "imageCredits": [
         {
             "course": "ECE 100",
-            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Printed_Circuit_Board_9990.jpg\" target=\"_blank\">Printed Circuit Board 9990.jpg</a> by Ashley Pomeroy, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\">CC BY 4.0</a>"
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Printed_Circuit_Board_9990.jpg\" target=\"_blank\" rel=\"noreferrer\">Printed Circuit Board 9990.jpg</a> by Ashley Pomeroy, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY 4.0</a>"
         },
         {
             "course": "ECE 331",
-            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Linux_command-line._Bash._GNOME_Terminal._screenshot.png\" target=\"_blank\">Linux command-line. Bash. GNOME Terminal. screenshot.png</a> by The GNOME Project, <a href=\"https://www.gnu.org/licenses/gpl-3.0.html\" target=\"_blank\">GPL</a>"
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Linux_command-line._Bash._GNOME_Terminal._screenshot.png\" target=\"_blank\" rel=\"noreferrer\">Linux command-line. Bash. GNOME Terminal. screenshot.png</a> by The GNOME Project, <a href=\"https://www.gnu.org/licenses/gpl-3.0.html\" target=\"_blank\" rel=\"noreferrer\">GPL</a>"
         },
         {
             "course": "ECE 403",
-            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:BWD_530A_oscilloscope_and_Mini-Lab_603A.jpg\" target=\"_blank\">BWD 530A oscilloscope and Mini-Lab 603A.jpg</a> by Peter Seligman, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\">CC BY-SA 4.0</a>"
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:BWD_530A_oscilloscope_and_Mini-Lab_603A.jpg\" target=\"_blank\" rel=\"noreferrer\">BWD 530A oscilloscope and Mini-Lab 603A.jpg</a> by Peter Seligman, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 4.0</a>"
         },
         {
             "course": "ECE 471",
-            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_Model_B_-_Top.jpg\" target=\"_blank\">Raspberry Pi 4 Model B - Top.jpg</a> by Laserlicht, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\">CC BY-SA 4.0</a>"
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_Model_B_-_Top.jpg\" target=\"_blank\" rel=\"noreferrer\">Raspberry Pi 4 Model B - Top.jpg</a> by Laserlicht, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 4.0</a>"
         },
         {
             "course": "ECE 486",
-            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Nyquist_sampling.gif\" target=\"_blank\">Nyquist sampling.gif</a> by Jacopo Bertolotti, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">CC0</a>"
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Nyquist_sampling.gif\" target=\"_blank\" rel=\"noreferrer\">Nyquist sampling.gif</a> by Jacopo Bertolotti, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noreferrer\">CC0</a>"
         },
         {
             "course": "COS 250",
-            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Graph_example_(Graph_theory).png\" target=\"_blank\">Graph example (Graph theory).png</a> by Römert, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\">CC BY-SA 3.0</a>"
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Graph_example_(Graph_theory).png\" target=\"_blank\" rel=\"noreferrer\">Graph example (Graph theory).png</a> by Römert, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 3.0</a>"
         },
         {
             "course": "COS 331",
-            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Information_kiosk_-_kernel_panic.jpg\" target=\"_blank\">Information kiosk - kernel panic.jpg</a> by MaciejLa, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">CC0</a>"
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Information_kiosk_-_kernel_panic.jpg\" target=\"_blank\" rel=\"noreferrer\">Information kiosk - kernel panic.jpg</a> by MaciejLa, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noreferrer\">CC0</a>"
         },
         {
             "course": "COS 442",
-            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg\" target=\"_blank\">BalticServers data center.jpg</a> by BalticServers.com, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\">CC BY-SA 3.0</a>"
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg\" target=\"_blank\" rel=\"noreferrer\">BalticServers data center.jpg</a> by BalticServers.com, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 3.0</a>"
         },
         {
             "course": "MAT 111",
-            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Polynomial_degree_8.png\" target=\"_blank\">Polynomial degree 8.png</a> by Luxure, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\">CC0</a>"
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Polynomial_degree_8.png\" target=\"_blank\" rel=\"noreferrer\">Polynomial degree 8.png</a> by Luxure, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noreferrer\">CC0</a>"
         },
         {
             "course": "HTY 104",
-            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg\" target=\"_blank\">Aldrin Apollo 11 original.jpg</a> by Neil Armstrong, Public domain"
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg\" target=\"_blank\" rel=\"noreferrer\">Aldrin Apollo 11 original.jpg</a> by Neil Armstrong, Public domain"
         },
         {
             "course": "ANT 101",
-            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Homo_habilis-KNM_ER_1813.jpg\" target=\"_blank\">Homo habilis-KNM ER 1813.jpg</a> by José-Manuel Benito Álvarez (España), Public domain"
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Homo_habilis-KNM_ER_1813.jpg\" target=\"_blank\" rel=\"noreferrer\">Homo habilis-KNM ER 1813.jpg</a> by José-Manuel Benito Álvarez (España), Public domain"
         },
         {
             "course": "CIE 210",
-            "html": "photo by NASA, <a href=\"https://images.nasa.gov/details/KSC-20210527-PH-FMX01_0150\" target=\"_blank\">KSC-20210527-PH-FMX01_0150</a>, public domain"
+            "html": "photo by NASA, <a href=\"https://images.nasa.gov/details/KSC-20210527-PH-FMX01_0150\" target=\"_blank\" rel=\"noreferrer\">KSC-20210527-PH-FMX01_0150</a>, public domain"
         },
         {
             "course": "ECE 405",
-            "html": "image by <a href=\"https://www.freepik.com\" target=\"_blank\">Freepik</a>"
+            "html": "image by <a href=\"https://www.freepik.com\" target=\"_blank\" rel=\"noreferrer\">Freepik</a>"
         },
         {
             "course": "ECE 406",
-            "html": "image from <a href=\"https://www.vecteezy.com\" target=\"_blank\">Vecteezy</a>"
+            "html": "image from <a href=\"https://www.vecteezy.com\" target=\"_blank\" rel=\"noreferrer\">Vecteezy</a>"
         }
     ]
 }

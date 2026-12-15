@@ -148,7 +148,7 @@ function Contact({active, email, contactItems, socialLinks}: IContactProps){
                                     <p>
                                         :{" "}
                                         {item.href ? (
-                                            <a href={item.href} target={item.href.startsWith("http") ? "_blank" : undefined}>
+                                            <a href={item.href} target={item.href.startsWith("http") ? "_blank" : undefined} rel="noreferrer">
                                                 {item.text}
                                             </a>
                                         ) : (
@@ -161,7 +161,7 @@ function Contact({active, email, contactItems, socialLinks}: IContactProps){
                         <div className="contact-icons">
                             <div className="contact-icon">
                                 {socialLinks.map((link) => (
-                                    <a key={link.href} href={link.href} target="_blank">
+                                    <a key={link.href} href={link.href} target="_blank" rel="noreferrer" aria-label={link.label}>
                                         <i className={link.icon} aria-hidden="true" />
                                     </a>
                                 ))}

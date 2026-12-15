@@ -233,3 +233,13 @@ button.theme-btn{
 .contact-form .form-status.error{
     color: var(--form-error);
 }
+
+/*Visitors who ask their system for less motion get instant section changes, hovers and flips*/
+@media (prefers-reduced-motion: reduce){
+    *,
+    *::before,
+    *::after{
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
