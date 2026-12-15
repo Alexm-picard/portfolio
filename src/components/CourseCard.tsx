@@ -1,17 +1,54 @@
+import {useEffect, useRef, type KeyboardEvent} from "react";
 import type {ICourse} from "../types/ICourse";
 
 interface ICourseCardProps{
     course: ICourse;
     revealed: boolean;
-    onReveal: () => void;
+    onToggle: () => void;
 }
 
-//Picture card for a class, clicking it fades the picture to show the details underneath
-function CourseCard({course, revealed, onReveal}: ICourseCardProps){
+//Picture card for a class, clicking it (or Enter/Space) fades the picture to show the details underneath
+//Only the side that is showing can be focused or read by screen readers, the other side is inert
+function CourseCard({course, revealed, onToggle}: ICourseCardProps){
+    const detailsRef = useRef<HTMLDivElement>(null);
+    const pictureRef = useRef<HTMLDivElement>(null);
+    const focusAfterFlip = useRef(false);
+    const detailsId = `course-${course.id}-details`;
+
+    //After a flip, focus follows to the side that is now showing instead of staying on the hidden one
+    useEffect(() => {
+        if(focusAfterFlip.current){
+            focusAfterFlip.current = false;
+            (revealed ? detailsRef : pictureRef).current?.focus();
+        }
+    }, [revealed]);
+
+    function flip(){
+        focusAfterFlip.current = true;
+        onToggle();
+    }
+
+    function handleKey(ev: KeyboardEvent<HTMLDivElement>){
+        if(ev.key === "Enter" || ev.key === " "){
+            ev.preventDefault();
+            flip();
+        }
+    }
+
     return (
         <div className="blogs">
-            {/*Details side, covered by the picture until it is revealed*/}
-            <div className="class">
+            {/*Details side, its text is also its accessible name*/}
+            <div
+                ref={detailsRef}
+                id={detailsId}
+                className="class"
+                role="button"
+                tabIndex={revealed ? 0 : -1}
+                aria-hidden={!revealed}
+                inert={!revealed}
+                onClick={flip}
+                onKeyDown={handleKey}
+            >
                 <div className="blog-text">
                     <h4>{course.code}</h4>
                     {course.required && <p>Required?: {course.required}</p>}
@@ -23,7 +60,19 @@ function CourseCard({course, revealed, onReveal}: ICourseCardProps){
                 </div>
             </div>
             {/*Picture side*/}
-            <div className={revealed ? "blog revealed" : "blog"} onClick={onReveal}>
+            <div
+                ref={pictureRef}
+                className={revealed ? "blog revealed" : "blog"}
+                role="button"
+                tabIndex={revealed ? -1 : 0}
+                aria-hidden={revealed}
+                inert={revealed}
+                aria-expanded={revealed}
+                aria-controls={detailsId}
+                aria-label={`${course.code}, ${course.name}. Activate for description.`}
+                onClick={flip}
+                onKeyDown={handleKey}
+            >
                 <img className={course.fit ? "fit" : undefined} src={course.image} alt={course.alt} />
                 <div className="blog-text">
                     <h4>{course.code}</h4>

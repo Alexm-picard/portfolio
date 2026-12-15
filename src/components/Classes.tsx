@@ -14,10 +14,14 @@ interface IClassesProps{
     transcripts: IDownloadLink[];
 }
 
-//Classes page: transcripts, then every class grouped by subject
+//Classes page: transcripts, then every class grouped by subject as flip cards
 function Classes({active, courseGroups, imageCredits, transcripts}: IClassesProps){
     //Only one card shows its details at a time
     const [revealed, setRevealed] = useState<string | null>(null);
+
+    function toggle(id: string){
+        setRevealed((current) => (current === id ? null : id));
+    }
 
     return (
         <Section id="blogs" className="sec4" active={active}>
@@ -28,6 +32,7 @@ function Classes({active, courseGroups, imageCredits, transcripts}: IClassesProp
                         {transcripts.map((transcript) => (
                             <DownloadButton key={transcript.href} {...transcript} />
                         ))}
+                        <p className="class-hint">Click a class to see its description.</p>
                     </div>
                     {courseGroups.map((group) => (
                         <Fragment key={group.heading}>
@@ -38,7 +43,7 @@ function Classes({active, courseGroups, imageCredits, transcripts}: IClassesProp
                                         key={course.id}
                                         course={course}
                                         revealed={revealed === course.id}
-                                        onReveal={() => setRevealed(course.id)}
+                                        onToggle={() => toggle(course.id)}
                                     />
                                 ))}
                             </div>
