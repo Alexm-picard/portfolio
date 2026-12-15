@@ -9,18 +9,21 @@ interface INavControlsProps{
 //Round buttons on the side of the page (bottom bar on phones) that switch sections
 function NavControls({items, active, onNavigate}: INavControlsProps){
     return (
-        <div className="controlls">
+        <nav className="controlls" aria-label="Sections">
             {items.map((item, index) => (
-                <div
+                <button
                     key={item.id}
+                    type="button"
                     className={`control control-${index + 1}${item.id === active ? " active-btn" : ""}`}
-                    data-id={item.id}
+                    aria-label={item.label}
+                    title={item.label}
+                    aria-current={item.id === active ? "page" : undefined}
                     onClick={() => onNavigate(item.id)}
                 >
                     <i className={item.icon} aria-hidden="true" />
-                </div>
+                </button>
             ))}
-        </div>
+        </nav>
     );
 }
 

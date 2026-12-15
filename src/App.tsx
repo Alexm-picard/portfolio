@@ -1,4 +1,4 @@
-import {useState} from "react";
+import {useEffect, useState} from "react";
 import Home from "./components/Home";
 import About from "./components/About";
 import Portfolio from "./components/Portfolio";
@@ -20,9 +20,32 @@ const projects: IProject[] = projectData.projects;
 const courseGroups: ICourseGroup[] = courseData.courseGroups;
 const imageCredits: IImageCredit[] = courseData.imageCredits;
 
-//Only one section is shown at a time
+//Reads the section id from the URL, e.g. #about, and falls back to home
+function sectionFromHash(): string{
+    const id = window.location.hash.slice(1);
+    return navItems.some((item) => item.id === id) ? id : "home";
+}
+
+//Only one section is shown at a time, the URL hash decides which one so refresh and back/forward work
 function App(){
-    const [active, setActive] = useState("home");
+    const [active, setActive] = useState(sectionFromHash);
+
+    useEffect(() => {
+        const onHashChange = () => setActive(sectionFromHash());
+        window.addEventListener("hashchange", onHashChange);
+        return () => window.removeEventListener("hashchange", onHashChange);
+    }, []);
+
+    //Start each section at the top of the page
+    useEffect(() => {
+        window.scrollTo(0, 0);
+    }, [active]);
+
+    function navigate(id: string){
+        if(id !== active){
+            window.location.hash = id;
+        }
+    }
 
     return (
         <>
@@ -45,7 +68,7 @@ function App(){
                 />
                 <Contact active={active === "contact"} contactItems={siteData.contactItems} socialLinks={siteData.socialLinks} />
             </main>
-            <NavControls items={navItems} active={active} onNavigate={setActive} />
+            <NavControls items={navItems} active={active} onNavigate={navigate} />
             <ThemeToggle />
         </>
     );
