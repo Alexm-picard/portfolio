@@ -180,17 +180,6 @@
                     "description": "Analysis of continuous linear time-invariant systems including Fourier series, Fourier transforms, Laplace transform techniques and their applications; transformation and properties of continuous signals and systems, convolution, transfer functions and state variable system representations."
                 },
                 {
-                    "id": "ece-331",
-                    "code": "ECE 331",
-                    "name": "Intro to UNIX Systems Admin",
-                    "image": "img/classes/ece331.jpg",
-                    "alt": "Bash shell in a Linux terminal",
-                    "status": "completed",
-                    "grade": "W",
-                    "why": "I'm taking this course to better understand server basics.",
-                    "description": "Topics include hardware and devices, file systems, user management, backup and recovery, application management, and network services such as NFS, NIS, DNS, DHCP, electronic mail, and Web servers. Problem-solving and diagnostic methods, performance tuning, legal and professional issues, ethics and policies, and security aspects of hosts on the Internet are discussed. Students gain hands-on experience and complete a project."
-                },
-                {
                     "id": "ece-342",
                     "code": "ECE 342",
                     "name": "Electronics I",
@@ -638,10 +627,6 @@
         {
             "course": "ECE 100",
             "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Printed_Circuit_Board_9990.jpg\" target=\"_blank\" rel=\"noreferrer\">Printed Circuit Board 9990.jpg</a> by Ashley Pomeroy, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY 4.0</a>"
-        },
-        {
-            "course": "ECE 331",
-            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Linux_command-line._Bash._GNOME_Terminal._screenshot.png\" target=\"_blank\" rel=\"noreferrer\">Linux command-line. Bash. GNOME Terminal. screenshot.png</a> by The GNOME Project, <a href=\"https://www.gnu.org/licenses/gpl-3.0.html\" target=\"_blank\" rel=\"noreferrer\">GPL</a>"
         },
         {
             "course": "ECE 403",
