@@ -83,6 +83,7 @@ button.theme-btn{
     gap: 1rem;
     color: var(--color-grey-2);
     font-size: 0.95rem;
+    text-align: center;
 }
 
 .reorder-bar .reset-order{
