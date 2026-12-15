@@ -1,6 +1,7 @@
 import Section from "./Section";
 import MainTitle from "./MainTitle";
 import DownloadButton from "./DownloadButton";
+import StatRing from "./StatRing";
 import type {IDownloadLink} from "../types/IDownloadLink";
 import type {IStat} from "../types/IStat";
 import type {ISkillGroup} from "../types/ISkillGroup";
@@ -15,7 +16,7 @@ interface IAboutProps{
     timeline: ITimelineEntry[];
 }
 
-//About page: bio, stats, skills, and the education/work timeline
+//About page: bio, stat rings, skills, and the education/work timeline
 function About({active, aboutText, resume, stats, skillGroups, timeline}: IAboutProps){
     return (
         <Section id="about" className="sec2 about" active={active}>
@@ -29,21 +30,10 @@ function About({active, aboutText, resume, stats, skillGroups, timeline}: IAbout
                     </div>
                 </div>
                 <div className="right-about">
-                    {stats.map((stat) => {
-                        //The label breaks onto two lines before its last word, e.g. "Credit hours / Earned"
-                        const split = stat.label.lastIndexOf(" ");
-                        return (
-                            <div className="about-item" key={stat.label}>
-                                <div className="abt-text">
-                                    <p className="large-text">{stat.value.toFixed(stat.decimals ?? 0)}</p>
-                                    <p className="small-text">
-                                        {stat.label.slice(0, split)}
-                                        <br /> {stat.label.slice(split + 1)}
-                                    </p>
-                                </div>
-                            </div>
-                        );
-                    })}
+                    {/*The rings animate each time the About page is opened*/}
+                    {stats.map((stat) => (
+                        <StatRing key={stat.label} stat={stat} animate={active} />
+                    ))}
                 </div>
             </div>
 

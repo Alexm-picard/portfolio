@@ -1,7 +1,7 @@
-//A number shown in the About section
+//A number shown in an SVG ring in the About section
 export interface IStat{
     label: string;
     value: number;
-    max?: number; //Optional upper bound, e.g. 4 for a GPA
+    max?: number; //When set the ring fills to value / max, otherwise it is a plain count and draws a full ring
     decimals?: number;
 }
