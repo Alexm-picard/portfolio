@@ -60,3 +60,98 @@ button.theme-btn{
     font-size: 1.9rem;
     font-weight: 700;
 }
+
+/*Text only screen readers hear, e.g. "The Bullpen moved to position 2 of 12."*/
+.sr-only{
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/*Portfolio: drag and drop reordering*/
+.reorder-bar{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    color: var(--color-grey-2);
+    font-size: 0.95rem;
+}
+
+.reorder-bar .reset-order{
+    background: none;
+    border: 1px solid var(--color-secondary);
+    border-radius: 30px;
+    color: inherit;
+    font: inherit;
+    padding: 0.4rem 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.reorder-bar .reset-order:hover,
+.reorder-bar .reset-order:focus-visible{
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+}
+
+.reorder-bar .reset-order:focus-visible{
+    outline: 3px solid var(--color-secondary);
+    outline-offset: 3px;
+}
+
+/*The dashed outline only shows on the card being dragged over*/
+.portfolios .portfolio-item{
+    cursor: grab;
+    outline: 3px dashed transparent;
+    outline-offset: 6px;
+    border-radius: 15px;
+    transition: opacity 0.2s ease-in-out, outline-color 0.2s ease-in-out;
+}
+
+.portfolios .portfolio-item.dragging{
+    opacity: 0.4;
+    cursor: grabbing;
+}
+
+.portfolios .portfolio-item.drop-target{
+    outline-color: var(--color-secondary);
+}
+
+/*Round grip button in the card's corner, focus it and use the arrow keys to move the card*/
+.portfolios .portfolio-item .drag-handle{
+    position: absolute;
+    top: 0.8rem;
+    left: 0.8rem;
+    z-index: 2;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    box-shadow: var(--box-shadow-1);
+    cursor: grab;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+}
+
+.portfolios .portfolio-item .drag-handle:focus-visible{
+    outline: 3px solid var(--color-secondary);
+    outline-offset: 2px;
+}
+
+/*Show a project's details while a link inside it has keyboard focus, like on hover*/
+.portfolios .portfolio-item .hover-items:focus-within{
+    opacity: 1;
+    transform: scale(1);
+}
