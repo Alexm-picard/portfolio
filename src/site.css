@@ -175,3 +175,61 @@ button.theme-btn{
     color: var(--color-grey-2);
     font-size: 0.95rem;
 }
+
+/*Contact form: the fields use this site's existing input styles; these rules only add the states*/
+.contact-form{
+    --form-error: #ff6b6b;
+}
+
+.light-mode .contact-form{
+    --form-error: #c0392b;
+}
+
+/*The browser's default placeholder grey is hard to read on the dark fields*/
+.contact-form .input-control input::placeholder,
+.contact-form .input-control textarea::placeholder{
+    color: var(--color-grey-2);
+}
+
+/*Rings are box-shadows so the fields keep their size*/
+.contact-content-con .right-contact .contact-form .input-control input:focus,
+.contact-content-con .right-contact .contact-form .input-control textarea:focus{
+    box-shadow: 0 0 0 2px var(--color-secondary);
+}
+
+.contact-content-con .right-contact .contact-form .input-control input.invalid,
+.contact-content-con .right-contact .contact-form .input-control textarea.invalid{
+    box-shadow: 0 0 0 2px var(--form-error);
+}
+
+.contact-form .hp-field{
+    display: none;
+}
+
+.contact-form button.main-btn{
+    background: none;
+    font-family: inherit;
+    font-size: inherit;
+    padding: 0;
+    cursor: pointer;
+}
+
+.contact-form button.main-btn:disabled{
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.contact-form button.main-btn:focus-visible{
+    outline: 3px solid var(--color-secondary);
+    outline-offset: 3px;
+}
+
+.contact-form .form-status{
+    min-height: 1.5rem;
+    margin-top: 1rem;
+    font-size: 0.95rem;
+}
+
+.contact-form .form-status.error{
+    color: var(--form-error);
+}

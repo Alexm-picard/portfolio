@@ -66,7 +66,12 @@ function App(){
                     imageCredits={imageCredits}
                     transcripts={siteData.transcripts}
                 />
-                <Contact active={active === "contact"} contactItems={siteData.contactItems} socialLinks={siteData.socialLinks} />
+                <Contact
+                    active={active === "contact"}
+                    email={siteData.contactEmail}
+                    contactItems={siteData.contactItems}
+                    socialLinks={siteData.socialLinks}
+                />
             </main>
             <NavControls items={navItems} active={active} onNavigate={navigate} />
             <ThemeToggle />
