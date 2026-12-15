@@ -8,3 +8,16 @@
     opacity: 0;
     pointer-events: none;
 }
+
+/*Section buttons are real <button>s now: drop the browser's button look so they match the old divs*/
+.controlls button.control{
+    border: none;
+    font: inherit;
+    color: inherit;
+}
+
+/*Keyboard focus ring for the section buttons*/
+.controlls .control:focus-visible{
+    outline: 3px solid var(--color-secondary);
+    outline-offset: 3px;
+}
