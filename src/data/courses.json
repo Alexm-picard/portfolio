@@ -690,6 +690,118 @@
         {
             "course": "ECE 406",
             "html": "image from <a href=\"https://www.vecteezy.com\" target=\"_blank\" rel=\"noreferrer\">Vecteezy</a>"
+        },
+        {
+            "course": "METCS 601",
+            "html": "<a href=\"https://unsplash.com/photos/bYiw48KLbmw\" target=\"_blank\" rel=\"noreferrer\">photo</a> by Pankaj Patel on Unsplash, <a href=\"https://unsplash.com/license\" target=\"_blank\" rel=\"noreferrer\">Unsplash License</a>"
+        },
+        {
+            "course": "METCS 521",
+            "html": "Python logo, a trademark of the Python Software Foundation, from <a href=\"https://www.python.org/community/logos/\" target=\"_blank\" rel=\"noreferrer\">python.org</a>"
+        },
+        {
+            "course": "METCS 526",
+            "html": "image from <a href=\"https://blog.logrocket.com/know-your-javascript-data-structures/\" target=\"_blank\" rel=\"noreferrer\">LogRocket Blog, \"Know your JavaScript data structures\"</a>"
+        },
+        {
+            "course": "METCS 622",
+            "html": "Java logo, a trademark of Oracle, from <a href=\"https://en.wikipedia.org/wiki/File:Java_programming_language_logo.svg\" target=\"_blank\" rel=\"noreferrer\">Wikipedia</a>"
+        },
+        {
+            "course": "ECE 177",
+            "html": "image from <a href=\"https://btechgeeks.com/c-program-to-print-hello-world/\" target=\"_blank\" rel=\"noreferrer\">BTechGeeks</a>"
+        },
+        {
+            "course": "ECE 198",
+            "html": "image from <a href=\"https://www.freecodecamp.org/news/how-to-compile-your-c-code-in-visual-studio-code/\" target=\"_blank\" rel=\"noreferrer\">\"How to compile your C++ code in Visual Studio Code\"</a> by Bolaji Ayodeji, freeCodeCamp"
+        },
+        {
+            "course": "ECE 342",
+            "html": "Hitachi J100A inverter, from the <a href=\"https://engineering.fandom.com/wiki/File:HitachiJ100A.jpg\" target=\"_blank\" rel=\"noreferrer\">Engineering Wiki (Fandom)</a>"
+        },
+        {
+            "course": "ECE 473",
+            "html": "image from <a href=\"https://www.sigarch.org/\" target=\"_blank\" rel=\"noreferrer\">ACM SIGARCH</a>"
+        },
+        {
+            "course": "COS 140",
+            "html": "image from <a href=\"https://codehs.com\" target=\"_blank\" rel=\"noreferrer\">CodeHS</a>"
+        },
+        {
+            "course": "MAT 122",
+            "html": "image from <a href=\"https://www.shutterstock.com/image-photo/414658900\" target=\"_blank\" rel=\"noreferrer\">Shutterstock</a>"
+        },
+        {
+            "course": "MAT 228",
+            "html": "thumbnail from <a href=\"https://www.youtube.com/watch?v=lbutEEz-1pw\" target=\"_blank\" rel=\"noreferrer\">\"Calculus 3 Final Review (Part 2)\"</a> by Ludus, YouTube"
+        },
+        {
+            "course": "ENG 101",
+            "html": "image from <a href=\"https://myperfectpaper.net/blog/how-to-write-an-essay/how-to-start-an-essay\" target=\"_blank\" rel=\"noreferrer\">MyPerfectPaper, \"How to start an essay\"</a>"
+        },
+        {
+            "course": "INV 121",
+            "html": "Innovation Engineering Blue Belt image from <a href=\"https://eurekaranch.com\" target=\"_blank\" rel=\"noreferrer\">Eureka! Ranch</a>"
+        },
+        {
+            "course": "CHY 121",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Brand_volumetric_flask_100ml.jpg\" target=\"_blank\" rel=\"noreferrer\">Brand volumetric flask 100ml.jpg</a> by Lucasbosch, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 3.0</a>"
+        },
+        {
+            "course": "CMJ 103",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Public_Speaking_Man.svg\" target=\"_blank\" rel=\"noreferrer\">Public Speaking Man.svg</a> by Vectortoons, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 4.0</a>"
+        },
+        {
+            "course": "COS 226",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Binary_search_tree.svg\" target=\"_blank\" rel=\"noreferrer\">Binary search tree.svg</a> by Dcoetzee, Public domain"
+        },
+        {
+            "course": "COS 475",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Artificial_Neural_Network_with_Chip.jpg\" target=\"_blank\" rel=\"noreferrer\">Artificial Neural Network with Chip.jpg</a> by mikemacmarketing, <a href=\"https://creativecommons.org/licenses/by/2.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY 2.0</a>"
+        },
+        {
+            "course": "ECE 210",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Breadboard_and_resistors.jpg\" target=\"_blank\" rel=\"noreferrer\">Breadboard and resistors.jpg</a> by Toluaj, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 3.0</a>"
+        },
+        {
+            "course": "ECE 275",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:JK_flip-flop_with_clock_enable.jpg\" target=\"_blank\" rel=\"noreferrer\">JK flip-flop with clock enable.jpg</a> by Lambtron, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 4.0</a>"
+        },
+        {
+            "course": "ECE 314",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Fourier_transform,_Fourier_series,_DTFT,_DFT.svg\" target=\"_blank\" rel=\"noreferrer\">Fourier transform, Fourier series, DTFT, DFT.svg</a> by Bob K, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noreferrer\">CC0</a>"
+        },
+        {
+            "course": "ECE 498 (Embedded Systems)",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Raspberry_Pi_Pico_2_microcontroller_development_board_001.jpg\" target=\"_blank\" rel=\"noreferrer\">Raspberry Pi Pico 2 microcontroller development board 001.jpg</a> by Shoot stufz, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 4.0</a>"
+        },
+        {
+            "course": "ECE 498 (Cyber Security)",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Cybersecurity.png\" target=\"_blank\" rel=\"noreferrer\">Cybersecurity.png</a> by jaydeep_, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noreferrer\">CC0</a>"
+        },
+        {
+            "course": "HTY 103",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:New_Map_of_North_America_(1763).JPG\" target=\"_blank\" rel=\"noreferrer\">New Map of North America (1763).JPG</a> by Robert Sayer, Public domain"
+        },
+        {
+            "course": "KPE 253",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Morning_Yoga_(134921595).jpeg\" target=\"_blank\" rel=\"noreferrer\">Morning Yoga (134921595).jpeg</a> by Baruc Acosta, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 3.0</a>"
+        },
+        {
+            "course": "MAT 126",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Graph_of_parabola_and_tangent_line.png\" target=\"_blank\" rel=\"noreferrer\">Graph of parabola and tangent line.png</a> by The Editor's Apprentice, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 4.0</a>"
+        },
+        {
+            "course": "MAT 258",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Slope_Field_2b.jpg\" target=\"_blank\" rel=\"noreferrer\">Slope Field 2b.jpg</a> by jjbeard, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noreferrer\">CC0</a>"
+        },
+        {
+            "course": "PHY 121",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Ideal_projectile_motion_for_different_angles.svg\" target=\"_blank\" rel=\"noreferrer\">Ideal projectile motion for different angles.svg</a> by Cmglee, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noreferrer\">CC BY-SA 3.0</a>"
+        },
+        {
+            "course": "PSY 100",
+            "html": "<a href=\"https://commons.wikimedia.org/wiki/File:Gray728.svg\" target=\"_blank\" rel=\"noreferrer\">Gray728.svg</a> by Mysid, Public domain"
         }
     ]
 }
