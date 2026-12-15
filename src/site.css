@@ -34,3 +34,29 @@ button.theme-btn{
     outline: 3px solid var(--color-secondary);
     outline-offset: 3px;
 }
+
+/*About: an SVG progress ring takes the place of the big number*/
+.about-container .right-about .about-item .stat-ring{
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.about-container .right-about .about-item .stat-ring svg{
+    flex-shrink: 0;
+    overflow: visible;
+}
+
+.stat-ring .ring-track{
+    stroke: var(--color-grey-5);
+}
+
+.stat-ring .ring-fill{
+    stroke: var(--color-secondary);
+}
+
+.stat-ring .ring-value{
+    fill: var(--color-secondary);
+    font-family: inherit;
+    font-size: 1.9rem;
+    font-weight: 700;
+}
