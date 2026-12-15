@@ -155,3 +155,22 @@ button.theme-btn{
     opacity: 1;
     transform: scale(1);
 }
+
+/*Classes: both sides of a card are buttons now (click or Enter/Space flips it)*/
+.blog-hold .blogs .blog,
+.blog-hold .blogs .class{
+    cursor: pointer;
+}
+
+.blog-hold .blogs .blog:focus-visible,
+.blog-hold .blogs .class:focus-visible{
+    outline: 3px solid var(--color-secondary);
+    outline-offset: 3px;
+}
+
+/*Hint under the transcript buttons, on its own line*/
+.main-title .btn-con-top .class-hint{
+    flex-basis: 100%;
+    color: var(--color-grey-2);
+    font-size: 0.95rem;
+}
