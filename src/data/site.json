@@ -179,12 +179,12 @@
         {
             "label": "LinkedIn",
             "icon": "fa-brands fa-linkedin-in",
-            "href": "http://www.linkedin.com/in/alexpicard0"
+            "href": "https://www.linkedin.com/in/alexpicard0"
         },
         {
             "label": "GitHub",
             "icon": "fa-brands fa-github",
-            "href": "http://www.github.com/Alexm-picard"
+            "href": "https://www.github.com/Alexm-picard"
         }
     ]
 }

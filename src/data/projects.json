@@ -73,7 +73,7 @@
             "description": "This project was the final project for ECE 275 Sequential Logic Systems and it used a Quartus II Cyclone III FPGA and the basic controls were the switches for moving up and down, while a button on the FPGA was used to reset to the starting state. The game also included lives through the colors of the paddles. the green is full of lives, yellow means you lost one life, orange is you've lost two lives, and being on red means that there's one life left. Also to make the game harder, there is a hard mode implemented where it turns the ball into the background color to hide where it is going until it reaches around 100 pixels away from the side walls.",
             "links": [
                 {
-                    "href": "http://www.github.com/Alexm-picard/Pong",
+                    "href": "https://www.github.com/Alexm-picard/Pong",
                     "kind": "github"
                 }
             ]
@@ -99,7 +99,7 @@
             "description": "This project was the final project for ECE 473 Computer Arch and Organization and it used Quartus, and an Altera Cyclone V FPGA. We used Verilog and block diagrams to build a simple 5 stage pipeline processor that has the implemented instructions from RISC-V. The processor has passed all 9 benchmark problems to test the processor including, but not limited to binary search and computing the fibonacci sequence. Code should work on github. If needed a zip file can be sent of 100% working design.",
             "links": [
                 {
-                    "href": "http://www.github.com/Alexm-picard/ECE473_proc",
+                    "href": "https://www.github.com/Alexm-picard/ECE473_proc",
                     "kind": "github"
                 }
             ]

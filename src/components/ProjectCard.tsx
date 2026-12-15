@@ -59,7 +59,7 @@ function ProjectCard({project, index, total, isDragging, isDropTarget, handleRef
             </button>
             <div className="image">
                 {/*draggable={false} so the browser drags the card, not just the picture*/}
-                <img className={project.fit ? "fit" : undefined} src={project.image} alt={project.alt} draggable={false} />
+                <img className={project.fit ? "fit" : undefined} src={project.image} alt={project.alt} draggable={false} loading="lazy" />
             </div>
             <div className="hover-items">
                 <h3>{project.title}</h3>
@@ -73,6 +73,7 @@ function ProjectCard({project, index, total, isDragging, isDropTarget, handleRef
                                 key={link.href}
                                 href={link.href}
                                 target="_blank"
+                                rel="noreferrer"
                                 className="icon"
                                 draggable={false}
                                 title={label}
