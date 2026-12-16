@@ -96,7 +96,7 @@
             "title": "RISC-V 5 Stage Pipeline Processor",
             "image": "img/ECE473_Presentation.jpg",
             "alt": "",
-            "description": "This project was the final project for ECE 473 Computer Arch and Organization and it used Quartus, and an Altera Cyclone V FPGA. We used Verilog and block diagrams to build a simple 5 stage pipeline processor that has the implemented instructions from RISC-V. The processor has passed all 9 benchmark problems to test the processor including, but not limited to binary search and computing the fibonacci sequence. Code should work on github. If needed a zip file can be sent of 100% working design.",
+            "description": "This project was the final project for ECE 473 Computer Arch and Organization and it used Quartus, and an Altera Cyclone V FPGA. We used Verilog and block diagrams to build a simple 5 stage pipeline processor that has the implemented instructions from RISC-V. The processor has passed all 9 benchmark problems to test the processor including, but not limited to binary search and computing the fibonacci sequence.",
             "links": [
                 {
                     "href": "https://www.github.com/Alexm-picard/ECE473_proc",

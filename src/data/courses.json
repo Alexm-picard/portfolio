@@ -71,7 +71,7 @@
                     "alt": "",
                     "status": "completed",
                     "grade": "3.67",
-                    "why": "I took this course to learn to recognize and apply proven design patterns, which I now use in production systems like The Bullpen.",
+                    "why": "I took this course to learn to recognize and apply proven design patterns, which I now use in systems like The Bullpen.",
                     "description": "Software design principles and Gang of Four design patterns (creational, structural, and behavioral), applied to building maintainable, extensible object-oriented systems."
                 }
             ]
