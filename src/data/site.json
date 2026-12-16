@@ -30,16 +30,6 @@
         "label": "Download CV",
         "href": "img/Alex-Picard-Resume.pdf"
     },
-    "transcripts": [
-        {
-            "label": "BU Transcript",
-            "href": "img/Alex-Picard-BU-Transcript.pdf"
-        },
-        {
-            "label": "UMaine Transcript",
-            "href": "img/Alex-Picard-UMaine-Transcript.pdf"
-        }
-    ],
     "intro": "I am a software engineer who builds and operates deployed ML systems. I hold a B.S. in Computer Engineering with a Minor in Computer Science from the University of Maine (2021-2025) and am pursuing an M.S. in Software Development at Boston University (2025-2027). I work as an ML Data Associate II at Amazon, designing adversarial prompts and evaluating multimodal training data for large language models. Outside of work, I built two deployed platforms: StudyForesight, a full-stack RAG study platform, and The Bullpen, a self-hosted baseball analytics platform that served four ML models through the 2026 MLB season. In my free time, I enjoy going to last-minute events, taking pictures, and learning new technologies. I am from Caribou, Maine, currently based in Brookline, MA, and open to opportunities throughout the United States. My specialties include software engineering, machine learning, and firmware engineering.",
     "aboutText": "As previously stated on the home page, I'm from Caribou, Maine and have done many different things from sports all four years of high school to reaching the rank of Eagle Scout and Brotherhood in the Scouts and the Order of the Arrow respectively. I learn best by building: outside of work and school I have taught myself full-stack web development, ML serving and MLOps, and retrieval-augmented generation, and used them to build two deployed platforms, The Bullpen and StudyForesight.",
     "portfolioIntro": "Some work and projects I have done. I count a project as technical if I spent over ten hours on it, or, for a team project, if the team averaged over ten hours per person.",

@@ -1,21 +1,18 @@
 import {Fragment, useState} from "react";
 import Section from "./Section";
 import MainTitle from "./MainTitle";
-import DownloadButton from "./DownloadButton";
 import CourseCard from "./CourseCard";
 import type {ICourseGroup} from "../types/ICourse";
 import type {IImageCredit} from "../types/IImageCredit";
-import type {IDownloadLink} from "../types/IDownloadLink";
 
 interface IClassesProps{
     active: boolean;
     courseGroups: ICourseGroup[];
     imageCredits: IImageCredit[];
-    transcripts: IDownloadLink[];
 }
 
-//Classes page: transcripts, then every class grouped by subject as flip cards
-function Classes({active, courseGroups, imageCredits, transcripts}: IClassesProps){
+//Classes page: every class grouped by subject as flip cards
+function Classes({active, courseGroups, imageCredits}: IClassesProps){
     //Only one card shows its details at a time
     const [revealed, setRevealed] = useState<string | null>(null);
 
@@ -29,9 +26,6 @@ function Classes({active, courseGroups, imageCredits, transcripts}: IClassesProp
                 <div className="main-title">
                     <MainTitle lead="My" highlight="Classes" background="My Classes" />
                     <div className="btn-con-top">
-                        {transcripts.map((transcript) => (
-                            <DownloadButton key={transcript.href} {...transcript} />
-                        ))}
                         <p className="class-hint">Click a class to see its description.</p>
                     </div>
                     {courseGroups.map((group) => (
