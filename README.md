@@ -29,7 +29,7 @@ npm run lint    # run ESLint
 - `src/components/`: one React component per section, plus the shared pieces.
 - `src/hooks/`: the stat count-up animation and the saved project order.
 - `Styles/styles.css`: the site's original stylesheet, compiled from `Styles/styles.scss` (which imports `Styles/_media.scss`). After editing the SCSS, recompile it, for example with `npx sass --no-source-map Styles/styles.scss Styles/styles.css`.
-- `src/site.css`: styles for the interactive pieces added on top of the original design (focus rings, drag handles, the contact form states).
+- `src/site.css`: styles for the interactive pieces added on top of the original design (focus rings, drag handles, the contact form states), plus a few small layout fixes.
 - `public/`: files served as they are: images, the favicon and the resume.
 
 ## Deployment

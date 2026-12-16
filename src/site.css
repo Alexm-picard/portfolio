@@ -1,6 +1,7 @@
 /*
   Additions to Styles/styles.css. That file is the source of truth for the design and is not edited;
-  everything here styles elements or states it doesn't have, using its color variables.
+  everything here styles elements or states it doesn't have, or fixes a small layout problem in it,
+  using its color variables.
 */
 
 /*Classes: the picture fades out to show the details card underneath*/
@@ -232,6 +233,26 @@ button.theme-btn{
 
 .contact-form .form-status.error{
     color: var(--form-error);
+}
+
+/*Contact info on phones: a value that doesn't fit beside its label moves onto the next line (still
+  right-aligned), and one that is too long even there can break, so the page never scrolls sideways*/
+@media screen and (max-width: 550px){
+    .contact-content-con .left-contact .contact-info .contact-item{
+        flex-wrap: wrap;
+    }
+
+    .contact-content-con .left-contact .contact-info .contact-item p{
+        margin-left: auto !important;
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    /*A long link breaks inside its text, so the colon before it doesn't end up alone on a line*/
+    .contact-content-con .left-contact .contact-info .contact-item p a{
+        display: inline;
+        word-break: break-all;
+    }
 }
 
 /*Visitors who ask their system for less motion get instant section changes, hovers and flips*/
