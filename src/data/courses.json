@@ -10,6 +10,7 @@
                     "image": "img/classes/metcs601.jpg",
                     "alt": "",
                     "status": "completed",
+                    "grade": "3.70",
                     "required": "Yes",
                     "why": "I took this course to sharpen the frontend skills I use in my deployed projects and to satisfy a core requirement of the MS in Software Development.",
                     "description": "Covers modern frontend web development, including HTML, CSS, and JavaScript/TypeScript, with a focus on building responsive, standards-compliant, and interactive web applications."
@@ -259,6 +260,7 @@
                     "image": "img/classes/ece498.jpg",
                     "alt": "",
                     "status": "completed",
+                    "grade": "4.00",
                     "required": "No",
                     "why": "I took this course as need one extra credit in ECE for a technical credit and this embedded system design class counts as one credit hour.",
                     "description": "Topics in electrical engineering not regularly covered in other courses. May include advanced microprocessor applications, robot applications, instrumentation semiconductor technology, introduction to VLSI design and microwave acoustics. Content can be varied to suit current needs."
@@ -378,6 +380,7 @@
                     "image": "img/classes/cos475.png",
                     "alt": "",
                     "status": "completed",
+                    "grade": "2.67",
                     "required": "No",
                     "why": "I took this course to understand more about the machine learning process",
                     "description": "Machine Learning is the study of how to build computer systems that learn from experience. It is a subfield of Artificial Intelligence and requires a good background knowledge in linear algebra (LA) and probability. The course will explain how to build systems that learn and adapt using examples from real-world applications. Main topics covered in this course includes supervised learning such as classification and regression, lasso, feature selection, neural networks, random forest, support vector machines, unsupervised learning like PCA, clustering, and GMM, deep convolutional neural network, generative adversarial networks, and reinforcement learning."
