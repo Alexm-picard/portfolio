@@ -50,7 +50,7 @@
         },
         {
             "label": "Credit hours Earned",
-            "value": 171
+            "value": 175
         },
         {
             "label": "Undergraduate GPA",
@@ -60,7 +60,7 @@
         },
         {
             "label": "Graduate GPA",
-            "value": 3.34,
+            "value": 3.40,
             "max": 4,
             "decimals": 2
         }
@@ -120,7 +120,7 @@
             "duration": "2025-2027",
             "title": "MS in Software Development",
             "organization": "Boston University",
-            "description": "Currently pursuing a Master of Science in Software Development (GPA 3.34). Completed coursework: Data Structures and Algorithms, Software Design and Patterns, Software Engineering, Advanced Programming Techniques, Information Structures with Python, Frontend Web Development. Server-Side Web Development and Database Design are next in Spring 2027."
+            "description": "Currently pursuing a Master of Science in Software Development (GPA 3.40). Completed coursework: Data Structures and Algorithms, Software Design and Patterns, Software Engineering, Advanced Programming Techniques, Information Structures with Python, Frontend Web Development. Server-Side Web Development and Database Design are next in Spring 2027."
         },
         {
             "kind": "work",
