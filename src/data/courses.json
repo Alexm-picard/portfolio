@@ -171,7 +171,7 @@
                     "image": "img/classes/ece314.png",
                     "alt": "",
                     "status": "completed",
-                    "grade": "1.0",
+                    "grade": "1.00",
                     "why": "I took this course to expand my knowledge of signal analysis and for future prerequisites.",
                     "description": "Analysis of continuous linear time-invariant systems including Fourier series, Fourier transforms, Laplace transform techniques and their applications; transformation and properties of continuous signals and systems, convolution, transfer functions and state variable system representations."
                 },
@@ -193,7 +193,7 @@
                     "image": "img/classes/ece342.jpg",
                     "alt": "",
                     "status": "completed",
-                    "grade": "2.7",
+                    "grade": "2.67",
                     "why": "I took this course to expand my knowledge of hardware development.",
                     "description": "Investigates semiconductor fundamentals of the p-n junction, BJT and MOSFET. Static and low-frequency dynamic models are developed and utilized in design and analysis. Explores basic electronic circuit building blocks based on diodes, BJT's MOSFET's and fully-compensated op-amps. Digital efforts are concentrated in the CMOS and pseudo-NMOS areas."
                 },
@@ -204,7 +204,7 @@
                     "image": "img/classes/ece405.jpg",
                     "alt": "",
                     "status": "completed",
-                    "grade": "3.0",
+                    "grade": "3.00",
                     "why": "I took this course as it is the first of three senior project semesters.",
                     "description": "First of a three-semester sequence of courses involving the design, implementation, and reporting of an engineering device, system or software package by an individual student or small group. Part one: project selection, feasibility studies and proposal writing."
                 },
@@ -226,7 +226,7 @@
                     "image": "img/classes/ece471.jpg",
                     "alt": "Raspberry Pi 4 Model B",
                     "status": "completed",
-                    "grade": "4.0",
+                    "grade": "4.00",
                     "why": "I took this course to expand my knowledge of firmware and software development.",
                     "description": "Application of micro-processors to the solution of design problems, including hardware characteristics, peripheral control techniques and system development."
                 },
@@ -237,7 +237,7 @@
                     "image": "img/classes/ece473.jpg",
                     "alt": "",
                     "status": "completed",
-                    "grade": "4.0",
+                    "grade": "4.00",
                     "why": "I'm taking this course to help round out my skills as a computer engineer, helping in my firmware engineering side.",
                     "description": "Evolution, design implementation, and evaluation of state-of-the-art systems; the organization and structure of computer systems; the architecture of single-processor computer systems; Memory Systems, including interleaving, hierarchies, virtual memory and cache implementations; Communications and I/O, including bus architectures, disk arrays, and DMA."
                 },
@@ -249,7 +249,7 @@
                     "alt": "Sampling a continuous-time signal",
                     "fit": true,
                     "status": "completed",
-                    "grade": "3.0",
+                    "grade": "3.00",
                     "why": "I took this course as it helped with understanding of analog and digital signals",
                     "description": "A study of discrete-time signals and systems, Z-transforms, discrete Fourier series, and transforms. Efficient implementations of discrete-time system and design of IIR, FIR, and multirate digital filter structures."
                 },
@@ -273,7 +273,7 @@
                     "alt": "Gantt chart of a project schedule",
                     "fit": true,
                     "status": "completed",
-                    "grade": "4.0",
+                    "grade": "4.00",
                     "why": "I took this course for a formal management course.",
                     "description": "Covers the basics with particular emphasis on Technical Project Management. Includes designing a project plan, selecting and allocating resources, team-building skills, project plan implementation, and other topics relevant to Project Management. Focuses on developing the skills needed to effectively manage a variety of technical projects, and to prepare students for certification as Project Management Professionals (PMP)."
                 },
@@ -323,7 +323,7 @@
                     "image": "img/classes/cos140.png",
                     "alt": "",
                     "status": "completed",
-                    "grade": "4.0",
+                    "grade": "4.00",
                     "why": "I took this course as it is required for the COS minor.",
                     "description": "A rigorous, non-programming introduction to the field of computer science. Several core areas of computer science are introduced, including digital logic, computer organization and architecture, operating systems, programming languages, and computer networks. For each, particular solutions to fundamental problems in the area are studied in depth to expose the student to what the field is actually about how computer scientists think. No programming is taught or required in the course."
                 },
@@ -335,7 +335,7 @@
                     "alt": "UML class diagram showing inheritance",
                     "fit": true,
                     "status": "completed",
-                    "grade": "3.3",
+                    "grade": "3.33",
                     "why": "I'm taking this course to get into the Computer Science department and this class is a base requirement.",
                     "description": "Introduces the student to the fundamental principles of object-oriented design and programming using a high-level object-oriented language. Focuses on the specification, design, and implementation of classes and the interactions between classes, inheritance, abstract classes, and polymorphism. Introduces fundamental data structures including stacks, queues, lists, and binary trees."
                 },
@@ -346,7 +346,7 @@
                     "image": "img/classes/cos226.png",
                     "alt": "",
                     "status": "completed",
-                    "grade": "2.7",
+                    "grade": "2.67",
                     "why": "I took this course to better understand data structures, and for higher-level computer science courses.",
                     "description": "Introduction to the fundamental principles of data structures, including their use, specification, and implementation, as well as fundamental principles of algorithms related to data structures. Data structures covered include lists, trees, graphs, and hash tables. Also covers the fundamentals of algorithm analysis and a basic introduction to NP-completeness."
                 },
@@ -488,7 +488,7 @@
                     "image": "img/classes/sts332.png",
                     "alt": "",
                     "status": "completed",
-                    "grade": "3.3",
+                    "grade": "3.33",
                     "why": "I'm taking this course to satisfy my statistics course.",
                     "description": "Statistical methods applicable to engineering including theory and application of classical and nonparametric methods."
                 }
