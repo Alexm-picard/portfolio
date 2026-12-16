@@ -52,6 +52,7 @@ function CourseCard({course, revealed, onToggle}: ICourseCardProps){
                 <div className="blog-text">
                     <h4>{course.code}</h4>
                     {course.required && <p>Required?: {course.required}</p>}
+                    {course.grade && <p>Grade: {course.grade}</p>}
                     {course.why && (
                         <p>{course.status === "completed" ? "Why I took this course" : "Why I'm taking this course"}: {course.why}</p>
                     )}
@@ -68,7 +69,7 @@ function CourseCard({course, revealed, onToggle}: ICourseCardProps){
                 inert={revealed}
                 aria-expanded={revealed}
                 aria-controls={detailsId}
-                aria-label={`${course.code}, ${course.name}. Activate for description.`}
+                aria-label={`${course.code}, ${course.name}. Activate for ${course.grade ? "grade and description" : "description"}.`}
                 onClick={flip}
                 onKeyDown={handleKey}
             >
