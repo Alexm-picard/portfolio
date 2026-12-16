@@ -33,7 +33,7 @@
                     "image": "img/classes/metcs521.png",
                     "alt": "",
                     "status": "completed",
-                    "grade": "3.33",
+                    "grade": "3.30",
                     "why": "I took this course to build a rigorous foundation in Python, the language I use most for ML and backend work.",
                     "description": "An introduction to information structures with Python, covering core data types, functions, object-oriented design, file handling, and program organization."
                 },
@@ -66,7 +66,7 @@
                     "image": "img/classes/metcs665.jpg",
                     "alt": "",
                     "status": "completed",
-                    "grade": "3.67",
+                    "grade": "3.70",
                     "why": "I took this course to learn to recognize and apply proven design patterns, which I now use in systems like The Bullpen.",
                     "description": "Software design principles and Gang of Four design patterns (creational, structural, and behavioral), applied to building maintainable, extensible object-oriented systems."
                 }
