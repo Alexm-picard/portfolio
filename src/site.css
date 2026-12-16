@@ -170,7 +170,7 @@ button.theme-btn{
     outline-offset: 3px;
 }
 
-/*Hint above the class cards*/
+/*Hint under the transcript buttons, on its own line*/
 .main-title .btn-con-top .class-hint{
     flex-basis: 100%;
     color: var(--color-grey-2);

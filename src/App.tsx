@@ -64,6 +64,7 @@ function App(){
                     active={active === "blogs"}
                     courseGroups={courseGroups}
                     imageCredits={imageCredits}
+                    transcripts={siteData.transcripts}
                 />
                 <Contact
                     active={active === "contact"}

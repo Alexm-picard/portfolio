@@ -8,7 +8,7 @@ What the site does:
 - A dark/light theme toggle that remembers the visitor's choice.
 - About: animated stat rings, skills and an education/work timeline.
 - Portfolio: visitors can drag the project cards into their own order (or move them with the arrow keys on each card's grip handle). The order is saved in their browser.
-- Classes: picture cards that flip to show why I took each class and what it covered, plus image credits.
+- Classes: picture cards that flip to show why I took each class and what it covered, plus transcript downloads and image credits.
 - Contact: a form that sends messages through [FormSubmit](https://formsubmit.co).
 
 ## Running it locally
@@ -30,7 +30,7 @@ npm run lint    # run ESLint
 - `src/hooks/`: the stat count-up animation and the saved project order.
 - `Styles/styles.css`: the site's original stylesheet, compiled from `Styles/styles.scss` (which imports `Styles/_media.scss`). After editing the SCSS, recompile it, for example with `npx sass --no-source-map Styles/styles.scss Styles/styles.css`.
 - `src/site.css`: styles for the interactive pieces added on top of the original design (focus rings, drag handles, the contact form states), plus a few small layout fixes.
-- `public/`: files served as they are: images, the favicon and the resume.
+- `public/`: files served as they are: images, the favicon, the resume and the transcripts.
 
 ## Deployment
 
