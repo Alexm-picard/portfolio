@@ -1,0 +1,250 @@
+/*
+  Additions to Styles/styles.css. That file is the source of truth for the design and is not edited;
+  everything here styles elements or states it doesn't have, using its color variables.
+*/
+
+/*Classes: the picture fades out to show the details card underneath*/
+.blog-hold .blogs .blog.revealed{
+    opacity: 0;
+    pointer-events: none;
+}
+
+/*Section buttons are real <button>s now: drop the browser's button look so they match the old divs*/
+.controlls button.control{
+    border: none;
+    font: inherit;
+    color: inherit;
+}
+
+/*Keyboard focus ring for the section buttons*/
+.controlls .control:focus-visible{
+    outline: 3px solid var(--color-secondary);
+    outline-offset: 3px;
+}
+
+/*The theme toggle is a real <button> now: same reset as the section buttons*/
+button.theme-btn{
+    border: none;
+    padding: 0;
+    font: inherit;
+    color: inherit;
+}
+
+.theme-btn:focus-visible{
+    outline: 3px solid var(--color-secondary);
+    outline-offset: 3px;
+}
+
+/*About: an SVG progress ring takes the place of the big number*/
+.about-container .right-about .about-item .stat-ring{
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.about-container .right-about .about-item .stat-ring svg{
+    flex-shrink: 0;
+    overflow: visible;
+}
+
+.stat-ring .ring-track{
+    stroke: var(--color-grey-5);
+}
+
+.stat-ring .ring-fill{
+    stroke: var(--color-secondary);
+}
+
+.stat-ring .ring-value{
+    fill: var(--color-secondary);
+    font-family: inherit;
+    font-size: 1.9rem;
+    font-weight: 700;
+}
+
+/*Text only screen readers hear, e.g. "The Bullpen moved to position 2 of 12."*/
+.sr-only{
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/*Portfolio: drag and drop reordering*/
+.reorder-bar{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    color: var(--color-grey-2);
+    font-size: 0.95rem;
+    text-align: center;
+}
+
+.reorder-bar .reset-order{
+    background: none;
+    border: 1px solid var(--color-secondary);
+    border-radius: 30px;
+    color: inherit;
+    font: inherit;
+    padding: 0.4rem 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.reorder-bar .reset-order:hover,
+.reorder-bar .reset-order:focus-visible{
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+}
+
+.reorder-bar .reset-order:focus-visible{
+    outline: 3px solid var(--color-secondary);
+    outline-offset: 3px;
+}
+
+/*The dashed outline only shows on the card being dragged over*/
+.portfolios .portfolio-item{
+    cursor: grab;
+    outline: 3px dashed transparent;
+    outline-offset: 6px;
+    border-radius: 15px;
+    transition: opacity 0.2s ease-in-out, outline-color 0.2s ease-in-out;
+}
+
+.portfolios .portfolio-item.dragging{
+    opacity: 0.4;
+    cursor: grabbing;
+}
+
+.portfolios .portfolio-item.drop-target{
+    outline-color: var(--color-secondary);
+}
+
+/*Round grip button in the card's corner, focus it and use the arrow keys to move the card*/
+.portfolios .portfolio-item .drag-handle{
+    position: absolute;
+    top: 0.8rem;
+    left: 0.8rem;
+    z-index: 2;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    box-shadow: var(--box-shadow-1);
+    cursor: grab;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+}
+
+.portfolios .portfolio-item .drag-handle:focus-visible{
+    outline: 3px solid var(--color-secondary);
+    outline-offset: 2px;
+}
+
+/*Show a project's details while a link inside it has keyboard focus, like on hover*/
+.portfolios .portfolio-item .hover-items:focus-within{
+    opacity: 1;
+    transform: scale(1);
+}
+
+/*Classes: both sides of a card are buttons now (click or Enter/Space flips it)*/
+.blog-hold .blogs .blog,
+.blog-hold .blogs .class{
+    cursor: pointer;
+}
+
+.blog-hold .blogs .blog:focus-visible,
+.blog-hold .blogs .class:focus-visible{
+    outline: 3px solid var(--color-secondary);
+    outline-offset: 3px;
+}
+
+/*Hint under the transcript buttons, on its own line*/
+.main-title .btn-con-top .class-hint{
+    flex-basis: 100%;
+    color: var(--color-grey-2);
+    font-size: 0.95rem;
+}
+
+/*Contact form: the fields use this site's existing input styles; these rules only add the states*/
+.contact-form{
+    --form-error: #ff6b6b;
+}
+
+.light-mode .contact-form{
+    --form-error: #c0392b;
+}
+
+/*The browser's default placeholder grey is hard to read on the dark fields*/
+.contact-form .input-control input::placeholder,
+.contact-form .input-control textarea::placeholder{
+    color: var(--color-grey-2);
+}
+
+/*Rings are box-shadows so the fields keep their size*/
+.contact-content-con .right-contact .contact-form .input-control input:focus,
+.contact-content-con .right-contact .contact-form .input-control textarea:focus{
+    box-shadow: 0 0 0 2px var(--color-secondary);
+}
+
+.contact-content-con .right-contact .contact-form .input-control input.invalid,
+.contact-content-con .right-contact .contact-form .input-control textarea.invalid{
+    box-shadow: 0 0 0 2px var(--form-error);
+}
+
+.contact-form .hp-field{
+    display: none;
+}
+
+.contact-form button.main-btn{
+    background: none;
+    font-family: inherit;
+    font-size: inherit;
+    padding: 0;
+    cursor: pointer;
+}
+
+.contact-form button.main-btn:disabled{
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.contact-form button.main-btn:focus-visible{
+    outline: 3px solid var(--color-secondary);
+    outline-offset: 3px;
+}
+
+.contact-form .form-status{
+    min-height: 1.5rem;
+    margin-top: 1rem;
+    font-size: 0.95rem;
+}
+
+.contact-form .form-status.error{
+    color: var(--form-error);
+}
+
+/*Visitors who ask their system for less motion get instant section changes, hovers and flips*/
+@media (prefers-reduced-motion: reduce){
+    *,
+    *::before,
+    *::after{
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/*About: keep the stat boxes as tall as their content instead of stretching them down the column*/
+.about-container .right-about{
+    align-content: start;
+}
