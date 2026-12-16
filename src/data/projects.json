@@ -29,7 +29,7 @@
                     "kind": "site"
                 },
                 {
-                    "href": "https://github.com/Alexm-picard/ai-study-program",
+                    "href": "https://github.com/Alexm-picard/studyforesight",
                     "kind": "github"
                 }
             ]
@@ -125,10 +125,6 @@
             "description": "Built a full-stack financial management platform using React, TypeScript, and Firestore with real-time expense tracking and automated payment notifications. Implemented API integrations and a NoSQL database for scalable user data management.",
             "links": [
                 {
-                    "href": "https://farhan-financial-planner.web.app/",
-                    "kind": "site"
-                },
-                {
                     "href": "https://github.com/Alexm-picard/Financial-planner",
                     "kind": "github"
                 }
@@ -171,11 +167,6 @@
                     "href": "https://github.com/sidhb23/Alfond-Data-Logger",
                     "kind": "github",
                     "label": "Team repository"
-                },
-                {
-                    "href": "https://github.com/Alexm-picard/AlfondDataLoggerCode",
-                    "kind": "github",
-                    "label": "My data logger code"
                 }
             ]
         }
