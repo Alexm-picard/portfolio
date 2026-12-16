@@ -52,7 +52,6 @@ function CourseCard({course, revealed, onToggle}: ICourseCardProps){
                 <div className="blog-text">
                     <h4>{course.code}</h4>
                     {course.required && <p>Required?: {course.required}</p>}
-                    {course.grade && <p>Grade: {course.grade}</p>}
                     {course.why && (
                         <p>{course.status === "completed" ? "Why I took this course" : "Why I'm taking this course"}: {course.why}</p>
                     )}

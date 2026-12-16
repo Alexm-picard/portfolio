@@ -243,3 +243,8 @@ button.theme-btn{
         transition-duration: 0.01ms !important;
     }
 }
+
+/*About: keep the stat boxes as tall as their content instead of stretching them down the column*/
+.about-container .right-about{
+    align-content: start;
+}
