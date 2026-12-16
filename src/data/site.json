@@ -141,7 +141,7 @@
             "duration": "May 2023-September 2024",
             "title": "ML Research Assistant",
             "organization": "Advanced Structures and Composites Center",
-            "description": "Designed a multi-fidelity active-learning system in PyTorch (physics-informed and feedforward neural networks) that replaced 28-100-day high-fidelity experiments with analytical low-fidelity models running in hours to days. Ported a 3,000-line MATLAB simulation codebase to modular Python, turning a manual process into an automated pipeline that runs unattended inside the active-learning loop. Served as one of three technical leads on a 10-person interdisciplinary research team, owning neural-network design and implementation."
+            "description": "Designed a multi-fidelity active-learning system in PyTorch (physics-informed and feedforward neural networks) using low-fidelity models that run in hours to days instead of 28-100-day experiments. Ported a 3,000-line MATLAB simulation codebase to modular Python, turning a manual process into an automated pipeline that runs unattended inside the active-learning loop. Served as one of three technical leads on a 10-person interdisciplinary research team, owning neural-network design and implementation."
         }
     ],
     "contactEmail": "am.picard03@gmail.com",
