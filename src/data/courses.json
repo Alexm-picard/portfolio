@@ -1,7 +1,7 @@
 {
     "courseGroups": [
         {
-            "heading": "Current Classes",
+            "heading": "Completed Graduate Classes",
             "courses": [
                 {
                     "id": "metcs-601",
@@ -9,16 +9,11 @@
                     "name": "Frontend Web Development",
                     "image": "img/classes/metcs601.jpg",
                     "alt": "",
-                    "status": "in-progress",
+                    "status": "completed",
                     "required": "Yes",
-                    "why": "I'm taking this course to sharpen the frontend skills I use in my deployed projects and to satisfy a core requirement of the MS in Software Development.",
+                    "why": "I took this course to sharpen the frontend skills I use in my deployed projects and to satisfy a core requirement of the MS in Software Development.",
                     "description": "Covers modern frontend web development, including HTML, CSS, and JavaScript/TypeScript, with a focus on building responsive, standards-compliant, and interactive web applications."
-                }
-            ]
-        },
-        {
-            "heading": "Completed Graduate Classes",
-            "courses": [
+                },
                 {
                     "id": "metcs-673",
                     "code": "METCS 673",
@@ -252,9 +247,9 @@
                     "name": "Topics in Elec & Computer Engineering",
                     "image": "img/classes/ece498.jpg",
                     "alt": "",
-                    "status": "in-progress",
+                    "status": "completed",
                     "required": "No",
-                    "why": "I'm taking this course as need one extra credit in ECE for a technical credit and this embedded system design class counts as one credit hour.",
+                    "why": "I took this course as need one extra credit in ECE for a technical credit and this embedded system design class counts as one credit hour.",
                     "description": "Topics in electrical engineering not regularly covered in other courses. May include advanced microprocessor applications, robot applications, instrumentation semiconductor technology, introduction to VLSI design and microwave acoustics. Content can be varied to suit current needs."
                 },
                 {
@@ -314,9 +309,9 @@
                     "name": "Foundations of Computer Sci",
                     "image": "img/classes/cos140.png",
                     "alt": "",
-                    "status": "in-progress",
+                    "status": "completed",
                     "grade": "4.0",
-                    "why": "I'm taking this course as it is required for the COS minor.",
+                    "why": "I took this course as it is required for the COS minor.",
                     "description": "A rigorous, non-programming introduction to the field of computer science. Several core areas of computer science are introduced, including digital logic, computer organization and architecture, operating systems, programming languages, and computer networks. For each, particular solutions to fundamental problems in the area are studied in depth to expose the student to what the field is actually about how computer scientists think. No programming is taught or required in the course."
                 },
                 {
@@ -373,7 +368,7 @@
                     "alt": "",
                     "status": "completed",
                     "required": "No",
-                    "why": "I'm taking this course to understand more about the machine learning process",
+                    "why": "I took this course to understand more about the machine learning process",
                     "description": "Machine Learning is the study of how to build computer systems that learn from experience. It is a subfield of Artificial Intelligence and requires a good background knowledge in linear algebra (LA) and probability. The course will explain how to build systems that learn and adapt using examples from real-world applications. Main topics covered in this course includes supervised learning such as classification and regression, lasso, feature selection, neural networks, random forest, support vector machines, unsupervised learning like PCA, clustering, and GMM, deep convolutional neural network, generative adversarial networks, and reinforcement learning."
                 },
                 {
