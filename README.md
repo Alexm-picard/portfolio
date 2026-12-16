@@ -8,7 +8,7 @@ What the site does:
 - A dark/light theme toggle that remembers the visitor's choice.
 - About: animated stat rings, skills and an education/work timeline.
 - Portfolio: visitors can drag the project cards into their own order (or move them with the arrow keys on each card's grip handle). The order is saved in their browser.
-- Classes: picture cards that flip to show why I took each class and what it covered, plus transcript downloads and image credits.
+- Classes: picture cards that flip to show each class's grade, why I took it and what it covered, plus transcript downloads and image credits.
 - Contact: a form that sends messages through [FormSubmit](https://formsubmit.co).
 
 ## Running it locally
