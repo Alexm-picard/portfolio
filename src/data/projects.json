@@ -5,7 +5,7 @@
             "title": "The Bullpen",
             "image": "img/bullpen-parks.jpg",
             "alt": "The Bullpen park explorer: one batted ball scored in all 30 MLB parks",
-            "description": "A self-hosted baseball analytics platform I built and operate at thebullpen.net, serving four ML models (LightGBM pitch heads and a 30-park multi-head MLP) from a Java / Spring Boot API with in-process ONNX Runtime, achieving p99 34 ms at a verified 300 req/s. I wrote the ML systems layer from scratch: a model registry with feature-schema-hash enforcement, shadow A/B routing, drift detection, and a human-gated retraining queue that retrained the serving model on ~1.2M batted balls unattended in 96.8 minutes, cutting per-park calibration error 10x. Operated with production discipline: 2,400+ tests, CI-enforced temporal-leakage and ONNX parity checks, 28 Prometheus alerts, drilled backups, and written postmortems.",
+            "description": "A self-hosted baseball analytics platform (thebullpen.net, offline until the 2027 season) that served four ML models (LightGBM pitch heads and a 30-park multi-head MLP) through the 2026 MLB season from a Java / Spring Boot API with in-process ONNX Runtime. I wrote the ML systems layer from scratch: a model registry with feature-schema-hash enforcement, shadow A/B routing, drift detection, and a human-gated retraining queue; one retrain ran unattended on ~1.2M batted balls in 96.8 minutes and registered a candidate behind the promotion gate. The post-pitch model beat a logistic-regression baseline (Brier 0.104 vs. 0.149) and scored 59.1% top-1 on 237k held-out 2026 pitches. Operated with production discipline: 2,400+ tests, CI-enforced temporal-leakage and ONNX parity checks, 34 Prometheus alerts, drilled backup restores, and written postmortems.",
             "links": [
                 {
                     "href": "https://thebullpen.net",
@@ -22,7 +22,7 @@
             "title": "StudyForesight",
             "image": "img/studyforesight.jpg",
             "alt": "StudyForesight landing page",
-            "description": "A full-stack RAG study platform (FastAPI/Python, React 19/TypeScript, Postgres + pgvector) deployed at studyforesight.com: an LLM tutor answers questions grounded only in the user's own uploads (PDFs, images via OCR, audio via Whisper, Word docs), with every answer citing its source passages. Features a two-stage retrieval pipeline (pgvector cosine search over an HNSW index plus Maximal Marginal Relevance reranking) fronted by a Redis semantic cache, a fault-tolerant idempotent ingestion pipeline with tenant isolation via Postgres row-level security, prompt-injection hardening, and a RAG-quality evaluation harness with synthetic load testing.",
+            "description": "A full-stack RAG study platform (FastAPI/Python, React 19/TypeScript, Postgres + pgvector) deployed at studyforesight.com: an LLM tutor answers questions grounded only in the user's own uploads (PDFs, images via OCR, audio via Whisper, Word docs), with every answer citing its source passages. Features a two-stage retrieval pipeline (pgvector cosine search over an HNSW index plus Maximal Marginal Relevance reranking) fronted by a Redis semantic cache, a fault-tolerant idempotent ingestion pipeline, prompt-injection hardening, and a 52-question RAG evaluation harness, backed by 1,339 backend tests at 86.93% line coverage.",
             "links": [
                 {
                     "href": "https://studyforesight.com",
