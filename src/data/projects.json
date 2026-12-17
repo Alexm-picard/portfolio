@@ -135,7 +135,7 @@
             "title": "To-Do Webpage (Cloud)",
             "image": "img/cloud-todo.jpg",
             "alt": "To-Do app form after adding a todo",
-            "description": "Containerized and deployed a multi-service web application with persistent state management using Docker and Redis. Implemented scalable cloud architecture on Jetstream2 for high-availability deployment.",
+            "description": "Containerized and deployed a multi-service web application with persistent state management using Docker and Redis. Implemented scalable cloud architecture for high-availability deployment, first deployed on Jetstream2, then migrated to AWS EC2.",
             "links": [
                 {
                     "href": "https://github.com/Alexm-picard/COS-442-Cloud-Computing-Final-Project",
