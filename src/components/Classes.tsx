@@ -32,7 +32,7 @@ function Classes({active, courseGroups, imageCredits, transcripts}: IClassesProp
                         {transcripts.map((transcript) => (
                             <DownloadButton key={transcript.href} {...transcript} />
                         ))}
-                        <p className="class-hint">Click a class to see its description.</p>
+                        <p className="class-hint">Click a class to see its grade and description.</p>
                     </div>
                     {courseGroups.map((group) => (
                         <Fragment key={group.heading}>
