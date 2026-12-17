@@ -122,7 +122,7 @@
             "title": "Financial Planner Web Application",
             "image": "img/financial-planner.jpg",
             "alt": "Financial Planner dashboard with sample data",
-            "description": "Built a full-stack financial management platform using React, TypeScript, and Firestore with real-time expense tracking and automated payment notifications. Implemented API integrations and a NoSQL database for scalable user data management.",
+            "description": "Built a full-stack financial management platform with React and TypeScript, an Express API, MongoDB and Auth0 sign-in. It tracks accounts and transactions, with reports on assets, liabilities and net worth, a calendar of due dates, payments and paydays, and a tuition cost calculator.",
             "links": [
                 {
                     "href": "https://github.com/Alexm-picard/Financial-planner",
