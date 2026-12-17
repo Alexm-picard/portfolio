@@ -7,7 +7,7 @@ export interface ICourse{
     alt: string;
     fit?: boolean; //Show the whole image instead of cropping it
     status: string; //"completed" or "in-progress", decides "Why I took" vs "Why I'm taking"
-    grade?: string; //Kept as a record, never shown on the page
+    grade?: string; //Shown on the details side as "Grade: <value>"
     required?: string;
     why?: string;
     description?: string;

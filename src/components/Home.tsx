@@ -21,7 +21,7 @@ function Home({active, intro, resume}: IHomeProps){
                 </div>
                 <div className="right-header">
                     <h1 className="name">
-                        Hi, my name is <span>Alex Picard,</span> and I'm a Software Development Graduate Student.
+                        Hi, my name is <span>Alex Picard,</span> and I'm a software engineer building ML systems.
                     </h1>
                     <p>{intro}</p>
                     <div className="btn-con">
