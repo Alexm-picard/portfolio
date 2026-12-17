@@ -209,6 +209,35 @@ button.theme-btn{
     }
 }
 
+/*Phones: the drag handle (40px, 0.8rem from the card's top left corner, see .drag-handle above) covered the
+  start of some titles. Up to 430px wide the details start at least 0.5rem below it. The extra top padding
+  is balanced by an empty item under the details whose height goes first when a card is full, so details
+  that already clear the handle stay centered where they were and only those that would reach it move down*/
+@media screen and (width <= 430px){
+    .portfolios .portfolio-item .hover-items{
+        padding-top: calc(0.8rem + 40px + 0.5rem);
+    }
+
+    .portfolios .portfolio-item .hover-items::after{
+        content: "";
+        flex: 0 1 calc(0.8rem + 40px + 0.5rem - 1rem);
+    }
+}
+
+/*With that padding the longest descriptions need a slightly smaller size from 341 to 373px and from 401 to
+  430px, fitted the same way as the sizes above; up to 340px and from 374 to 400px they keep today's size*/
+@media screen and (340px < width <= 400px){
+    .portfolios .portfolio-item .hover-items p{
+        font-size: clamp(0.65rem, max(2.67cqi + 5.32px, 11.401cqi - 17.07px), 0.8rem);
+    }
+}
+
+@media screen and (400px < width <= 430px){
+    .portfolios .portfolio-item .hover-items p{
+        font-size: clamp(0.75rem, 1cqi + 10.53px, 0.9rem);
+    }
+}
+
 /*Classes: both sides of a card are buttons now (click or Enter/Space flips it)*/
 .blog-hold .blogs .blog,
 .blog-hold .blogs .class{
