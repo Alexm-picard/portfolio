@@ -158,6 +158,15 @@ button.theme-btn{
     transform: scale(1);
 }
 
+/*Between 1000 and 1120px wide the single column of cards is at its narrowest (425 to 543px), and
+  the DC-DC description pushed that card's title and GitHub button out of the card. Descriptions
+  there use 1rem, the size Styles/styles.css already gives them at 650px and below*/
+@media screen and (width > 1000px) and (width < 1120px){
+    .portfolios .portfolio-item .hover-items p{
+        font-size: 1rem;
+    }
+}
+
 /*Classes: both sides of a card are buttons now (click or Enter/Space flips it)*/
 .blog-hold .blogs .blog,
 .blog-hold .blogs .class{
