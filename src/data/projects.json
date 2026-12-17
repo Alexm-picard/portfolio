@@ -83,7 +83,7 @@
             "title": "DC-DC Power Supply",
             "image": "img/IMG_7238.jpg",
             "alt": "",
-            "description": "This project was the final project for ECE 210 where we went through the whole process of developing a DC-DC boost converter. Through this project, we did all the math needed, along with running simulations with Ngspice, and MATLAB. Once our design met the design specification, we implemented it on a breadboard and debugged it until we met the specifications through measuring tools such as the Analog Digilent II and a voltmeter. Finally, throughout the process, we had to document our process steps and report them in a technical report.",
+            "description": "This project was the final project for ECE 214 where we went through the whole process of developing a DC-DC boost converter. Through this project, we did all the math needed, along with running simulations with Ngspice, and MATLAB. Once our design met the design specification, we implemented it on a breadboard and debugged it until we met the specifications through measuring tools such as the Analog Digilent II and a voltmeter. Finally, throughout the process, we had to document our process steps and report them in a technical report.",
             "links": [
                 {
                     "href": "https://github.com/Alexm-picard/DC-DC-Boost",
