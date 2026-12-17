@@ -109,7 +109,7 @@
             "title": "ASL Interpreter",
             "image": "img/asl-alphabet.png",
             "alt": "",
-            "description": "Engineered a deep learning solution for American Sign Language translation using transfer learning on MobileNetV2, successfully recognizing ASL letters. Deployed edge computing implementation on Raspberry Pi 5 for optimized real-time inference.",
+            "description": "Engineered a deep learning solution for American Sign Language translation using transfer learning on MobileNetV2, successfully recognizing ASL letters. Converted the model to TensorFlow Lite for deployment on a Raspberry Pi 5.",
             "links": [
                 {
                     "href": "https://github.com/Alexm-picard/ASL-Interpreter",
