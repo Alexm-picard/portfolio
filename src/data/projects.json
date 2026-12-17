@@ -5,7 +5,7 @@
             "title": "The Bullpen",
             "image": "img/bullpen-parks.jpg",
             "alt": "The Bullpen park explorer: one batted ball scored in all 30 MLB parks",
-            "description": "A self-hosted baseball analytics platform (thebullpen.net, offline until the 2027 season) that served four ML models (LightGBM pitch heads and a 30-park multi-head MLP) through the 2026 MLB season from a Java / Spring Boot API with in-process ONNX Runtime. I wrote the ML systems layer from scratch: a model registry with feature-schema-hash enforcement, shadow A/B routing, drift detection, and a human-gated retraining queue; one retrain ran unattended on ~1.2M batted balls in 96.8 minutes and registered a candidate behind the promotion gate. The post-pitch model beat a logistic-regression baseline (Brier 0.104 vs. 0.149) and scored 59.1% top-1 on 237k held-out 2026 pitches. Operated with production discipline: 2,400+ tests, CI-enforced temporal-leakage and ONNX parity checks, 34 Prometheus alerts, drilled backup restores, and written postmortems.",
+            "description": "A self-hosted baseball analytics platform (thebullpen.net, offline until the 2027 season) that served four ML models through the 2026 MLB season from a Java / Spring Boot API with in-process ONNX Runtime. I wrote the ML systems layer from scratch: a model registry, shadow A/B routing, drift detection, and a human-gated retraining queue. The post-pitch model beat a logistic-regression baseline (Brier 0.104 vs. 0.149). Operated with 2,400+ tests, CI-enforced leakage and ONNX parity checks, 34 Prometheus alerts, and drilled backup restores.",
             "links": [
                 {
                     "href": "https://thebullpen.net",
@@ -83,7 +83,7 @@
             "title": "DC-DC Power Supply",
             "image": "img/IMG_7238.jpg",
             "alt": "",
-            "description": "This project was the final project for ECE 214 where we went through the whole process of developing a DC-DC boost converter. Through this project, we did all the math needed, along with running simulations with Ngspice, and MATLAB. Once our design met the design specification, we implemented it on a breadboard and debugged it until we met the specifications through measuring tools such as the Analog Digilent II and a voltmeter. Finally, throughout the process, we had to document our process steps and report them in a technical report.",
+            "description": "This project was the final project for ECE 214 where we went through the whole process of developing a DC-DC boost converter. Through this project, we did all the math needed, along with running simulations with Ngspice, and MATLAB. Once our design met the design specification, we implemented it on a breadboard and debugged it until we met the specifications through measuring tools such as the Digilent Analog Discovery 2 and a voltmeter. Finally, throughout the process, we had to document our process steps and report them in a technical report.",
             "links": [
                 {
                     "href": "https://github.com/Alexm-picard/DC-DC-Boost",
@@ -109,7 +109,7 @@
             "title": "ASL Interpreter",
             "image": "img/asl-alphabet.png",
             "alt": "",
-            "description": "Engineered a deep learning solution for American Sign Language translation using transfer learning on MobileNetV2, successfully recognizing ASL letters. Deployed edge computing implementation on Raspberry Pi 5 for optimized real-time inference.",
+            "description": "Engineered a deep learning solution for American Sign Language translation using transfer learning on MobileNetV2, successfully recognizing ASL letters. Converted the model to TensorFlow Lite for deployment on a Raspberry Pi 5.",
             "links": [
                 {
                     "href": "https://github.com/Alexm-picard/ASL-Interpreter",
@@ -135,7 +135,7 @@
             "title": "To-Do Webpage (Cloud)",
             "image": "img/cloud-todo.jpg",
             "alt": "To-Do app form after adding a todo",
-            "description": "Containerized and deployed a multi-service web application with persistent state management using Docker and Redis. Implemented scalable cloud architecture for high-availability deployment, first deployed on Jetstream2, then migrated to AWS EC2.",
+            "description": "Containerized and deployed a multi-service web application with persistent state management using Docker and Redis. First deployed on Jetstream2, then migrated to AWS EC2.",
             "links": [
                 {
                     "href": "https://github.com/Alexm-picard/COS-442-Cloud-Computing-Final-Project",

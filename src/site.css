@@ -158,6 +158,57 @@ button.theme-btn{
     transform: scale(1);
 }
 
+/*Project details scroll instead of being cut off if they are ever taller than their card (another font,
+  a longer description). Auto margins on the first and last item center the details when they fit, as
+  justify-content: center did, but start them at the top when they don't, so no text is out of reach.
+  The overlay is also the size container for the description sizes below*/
+.portfolios .portfolio-item .hover-items{
+    container-type: inline-size;
+    overflow-y: auto;
+    justify-content: flex-start;
+}
+
+.portfolios .portfolio-item .hover-items > :first-child{
+    margin-top: auto;
+}
+
+.portfolios .portfolio-item .hover-items > :last-child{
+    margin-bottom: auto;
+}
+
+/*Description sizes that follow the card's width (1cqi is 1% of the overlay's content width). Each layout
+  band of Styles/styles.css keeps its own size as the maximum, so wherever every description fits the
+  cards look as before, and where a card is too narrow for the longest ones the size shrinks smoothly.
+  The preferred size is the larger of two lines fitted under the largest size at which all of today's
+  descriptions fit: the first follows narrow cards, the second rises back to the band's size at the
+  width where they all fit at it. Measured in Chrome at every width from 320 to 2560px; after changing
+  a description, measure again (until then a card that is too full scrolls)*/
+@media screen and (650px < width <= 1650px){
+    .portfolios .portfolio-item .hover-items p{
+        font-size: clamp(0.75rem, max(1.94cqi + 8.33px, 10.401cqi - 38.66px), 1.25rem);
+    }
+}
+
+/*Three columns of narrower, taller cards*/
+@media screen and (width > 1650px){
+    .portfolios .portfolio-item .hover-items p{
+        font-size: clamp(0.75rem, max(2.64cqi + 8.47px, 31.696cqi - 109.42px), 1.25rem);
+    }
+}
+
+/*Phones: in each of these bands the longest description didn't fit for the first few pixels*/
+@media screen and (500px < width <= 650px){
+    .portfolios .portfolio-item .hover-items p{
+        font-size: clamp(0.75rem, 13.401cqi - 36.53px, 1rem);
+    }
+}
+
+@media screen and (400px < width <= 500px){
+    .portfolios .portfolio-item .hover-items p{
+        font-size: clamp(0.75rem, 14.402cqi - 27.94px, 0.9rem);
+    }
+}
+
 /*Classes: both sides of a card are buttons now (click or Enter/Space flips it)*/
 .blog-hold .blogs .blog,
 .blog-hold .blogs .class{
