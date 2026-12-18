@@ -54,8 +54,8 @@
         {
             "id": "multi-fidelity-physics-informed-neural-network",
             "title": "Multi-Fidelity Physics-Informed Neural Network",
-            "image": "img/pinn-plot.jpg",
-            "alt": "Plot of MF-PINN output against high- and low-fidelity data for concrete compressive strength",
+            "image": "img/pinn-rmse-vs-n.png",
+            "alt": "Line charts of test RMSE against the number of measured training rows, from 25 to all, averaged over 10 splits, for the MF-PINN, MF NN, HF-only NN and linear regression, with all eight inputs and with the water-to-binder ratio only. Error generally falls as rows increase; the formula alone is a dashed line at 10.58 MPa.",
             "fit": true,
             "description": "Final project for ECE 491 Deep Learning, built with Max Ernenwein: a PyTorch demonstration of how multi-fidelity physics-informed neural networks work, applied to the concrete compressive strength dataset, showing how a model trained on plentiful low-fidelity data can be corrected with sparse high-fidelity data. Builds on the multi-fidelity active-learning research I did at the Advanced Structures and Composites Center.",
             "links": [
