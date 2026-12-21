@@ -57,7 +57,7 @@
             "image": "img/pinn-rmse-vs-n.png",
             "alt": "Line charts of test RMSE against the number of measured training rows, from 25 to all, averaged over 10 splits, for the MF-PINN, MF NN, HF-only NN and linear regression, with all eight inputs and with the water-to-binder ratio only. Error generally falls as rows increase; the formula alone is a dashed line at 10.58 MPa.",
             "fit": true,
-            "description": "PyTorch study comparing a physics-informed network with four baselines on 10 random splits grouped by mix design, at five training-set sizes; fully reproducible. The network corrects a published concrete-strength formula (Abrams' law) with measured data. With 25 training rows it beat a plain network in 8 of 10 splits (test RMSE 9.44 vs 9.97 MPa), not statistically significant; with more data, the differences shrank or reversed. Rebuilt from my ECE 491 project with Max Ernenwein.",
+            "description": "PyTorch study comparing a physics-informed network with four baselines on 10 random splits grouped by mix design, at five training-set sizes; fully reproducible. The network corrects a published concrete-strength formula (Abrams' law) with measured data. With 25 training rows it had lower test error than a plain network in 8 of 10 splits (RMSE 9.44 vs 9.97 MPa), not statistically significant; with more data, the differences shrank or reversed. Rebuilt from my ECE 491 project with Max Ernenwein.",
             "links": [
                 {
                     "href": "https://github.com/Alexm-picard/Multi-Fidelity-Physics-Informed-Neural-Network",
