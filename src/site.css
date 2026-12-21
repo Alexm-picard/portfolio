@@ -118,6 +118,14 @@ button.theme-btn{
     transition: opacity 0.2s ease-in-out, outline-color 0.2s ease-in-out;
 }
 
+/*Images marked "fit" in projects.json (charts) are shown whole on white, as on the course cards,
+  instead of being cropped to fill the card*/
+.portfolios .portfolio-item img.fit{
+    object-fit: contain;
+    background-color: #fff;
+    padding: 0.5rem;
+}
+
 .portfolios .portfolio-item.dragging{
     opacity: 0.4;
     cursor: grabbing;
